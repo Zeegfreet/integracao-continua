@@ -1,13 +1,13 @@
 
-name: ci
+name: Continuous Integration
 on:
   push:
     branches: [main]
   pull_request:
      branches: [main]
 jobs:
-  ci:
-    name: Testes
+  testes:
+    name: ci
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
